@@ -1,0 +1,25 @@
+{
+  "name": "juppi-website",
+  "version": "1.0.0",
+  "description": "Juppi Discord Bot Official Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "serve": "npx serve -s . -l 8080",
+    "build": "echo 'No build process needed for static site'"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "website",
+    "juppi",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Juppi Team",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
